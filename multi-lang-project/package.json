@@ -1,0 +1,16 @@
+{
+  "name": "multi-lang-project",
+  "version": "1.0.0",
+  "description": "Projet TypeScript pour les exercices SonarQube",
+  "main": "src/main/typescript/userService.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "sonar": "sonar-scanner"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.0"
+  }
+}
